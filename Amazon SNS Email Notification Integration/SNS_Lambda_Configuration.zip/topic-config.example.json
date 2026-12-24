@@ -1,0 +1,7 @@
+{
+  "topic_name": "CHANGE_ME_CAPTUREMOMENTS_TOPIC",
+  "region": "ap-south-1",
+  "subscription_protocol": "email",
+  "subscription_endpoint": "CHANGE_ME_EMAIL_ADDRESS",
+  "note": "Confirm the email subscription using the AWS SNS confirmation email."
+}
